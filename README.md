@@ -16,13 +16,6 @@ My app answers three questions:
 
 **Putting it together:** select games that are both on the value list and active list become GamePick objects. is_worth_it() keeps the games that have at least 2 hours per dollar and 100+ players online. The app prints the top 3 games, and Gemini provides a brief description of the game and who is to likely enjoy it
 
-## Data
-The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-games-dataset) on Kaggle, collected in March 2025. The dataset is shared under the MIT License by its creator, artermiloff. This repo uses `steam_games.csv`, a smaller file made for the course: the 1,000 games with the most reviews.
-
-## Built with
-- Python and pandas, in Google Colab
-- My outside tool: Gemini
-
 ## How to run it
 
 1. Oepn the GameWise.ipynb file from this repository
@@ -33,6 +26,13 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 
 ## Example output
 Coming soon
+
+## Data
+The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-games-dataset) on Kaggle, collected in March 2025. The dataset is shared under the MIT License by its creator, artermiloff. This repo uses `steam_games.csv`, a smaller file made for the course: the 1,000 games with the most reviews.
+
+## Built with
+- Python and pandas, in Google Colab
+- My outside tool: Gemini
 
 ## AI Use Disclosure
 - **I used AI tools:** Yes
