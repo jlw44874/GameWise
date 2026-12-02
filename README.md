@@ -10,9 +10,9 @@ My user base consists of budget-conscious PC gamers deciding which Steam game to
 
 ## What it does
 My app answers three questions:
-**Sub-question 1:** Which games are good and match the gamer’s preferred genre and budget?
-**Sub-question 2:** Which matching games offer the most average playtime per dollar?
-**Sub-question 3:** Which matching games still have enough players online to be worth buying?
+- **Sub-question 1:** Which games are good and match the gamer’s preferred genre and budget?
+- **Sub-question 2:** Which matching games offer the most average playtime per dollar?
+- **Sub-question 3:** Which matching games still have enough players online to be worth buying?
 
 **Putting it together:** select games that are both on the value list and active list become GamePick objects. is_worth_it() keeps the games that have at least 2 hours per dollar and 100+ players online. The app prints the top 3 games, and Gemini provides a brief description of the game and who is to likely enjoy it
 
