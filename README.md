@@ -2,6 +2,8 @@
 
 My app helps PC gamers decide which Steam game to purchase by comparing games that fit their genre, budget, playtime, and current online players. 
 
+**Live web app:** [Open GameWise](https://gamewise-9pjt4q3tbnb6vl9n94wv8a.streamlit.app/)
+
 > A course project for **MIST 4600: Computer Programming in Business** at the University of Georgia's Terry College of Business (Fall 2026).
 
 ## Problem
@@ -74,7 +76,7 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 ## AI Use Disclosure
 - **I used AI tools:** Yes
 - **Tools:** Claude
-- **What I asked:** I asked Claude to draft my codes and guide me through Colab/GitHub processes I was not familiar with. Additionally, I asked it to review my final project against the rubric. Lastly, I also asked it for guidance with the Gemini issue where it was not returning the game summaries due to overload.   
+- **What I asked:** I asked Claude to draft my codes and guide me through Colab/GitHub processes I was not familiar with. Additionally, I asked it to review my final project against the rubric. I also asked it for guidance with the Gemini issue where it was not returning the game summaries due to overload. Lastly, I asked it guide me through making my live website.
 - **What I added, changed, or fixed in the AI's output:** I chose the name of the app, the sub questions, the class, the example scenarios, tweaked some of its drafted codes, and lastly checked over the data to make sure it was accurate.
 - **What I designed and wrote entirely myself:** all the explanations of the code, the recommendation, the app name, and the sub questions.
 - **I understand every line of code I am submitting:** Yes
