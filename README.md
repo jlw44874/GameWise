@@ -18,12 +18,12 @@ My app answers three questions:
 
 ## How to run it
 
-1. Open the GameWise.ipynb file from this repository
-2. Download steam_games.csv and input it into your Google Drive. The setup cell searches your Google Drive for this file and implements it into Colab
+1. Open the GameWise.ipynb file from this repository.
+2. Download steam_games.csv and input it into your Google Drive. The setup cell searches your Google Drive for this file and implements it into Colab.
 3. Go to the Gemini website and get an API key. In Colab, click the key icon on the left and add a secret named "GEMINI_API_KEY" with your key as its value, and turn on Notebook Access
-4. Run the setup cell and allow access to your Google Drive.
+4. Choose runtime --> Run all, and allow access to your Google Drive. 
 5. To test with different genre or budget, change genre=RPG and budget=20 in sub question 1 and sub question 3 example cells, then run it again.  
-6. For the cells that use Gemini, it may display an error because of Gemini being overloaded. If this error comes about, the app waits and tries again, if the runs are not successful, it shows a short message instead of crashing. If the problem persists, keep running it periodically until it works to get the game descriptions
+6. For the cells that use Gemini, it may display an error because of Gemini being overloaded. If this error comes about, the app waits and tries again, if the runs are not successful, it shows a short message instead of crashing. If the problem persists, keep running it periodically until it works to get the game descriptions.
 
 ## Example output
 
