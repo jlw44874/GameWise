@@ -35,12 +35,12 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 Coming soon
 
 ## AI Use Disclosure
-**I used AI tools:** Yes
-**Tools:** Claude
-**What I asked:** I asked Claude to draft my codes and guide me through Colab/GitHub processes I was not familair with. Additionally, I asked it to review my final project against the rubric. Lastly, I also asked it for guidance with the Gemini issue where it was not returning the game summaries due to overload.   
-""What I added, changed, or fixed in the AI's output:** I chose the name of the app, the sub questions, the class, the example scenarios, tweaked some of its drafted codes, and lastly checked over the data to make sure it was accurate.
-**What I designed and wrote entirely myself:** all the explanations of the code, the recommendation, the app name, and the sub questions.
-**I understand every line of code I am submitting:** Yes
+-**I used AI tools:** Yes
+-**Tools:** Claude
+-**What I asked:** I asked Claude to draft my codes and guide me through Colab/GitHub processes I was not familair with. Additionally, I asked it to review my final project against the rubric. Lastly, I also asked it for guidance with the Gemini issue where it was not returning the game summaries due to overload.   
+-**What I added, changed, or fixed in the AI's output:** I chose the name of the app, the sub questions, the class, the example scenarios, tweaked some of its drafted codes, and lastly checked over the data to make sure it was accurate.
+-**What I designed and wrote entirely myself:** all the explanations of the code, the recommendation, the app name, and the sub questions.
+-**I understand every line of code I am submitting:** Yes
 
 
 ## Author
