@@ -5,7 +5,7 @@ My app helps PC gamers decide which Steam game to purchase by comparing games th
 > A course project for **MIST 4600: Computer Programming in Business** at the University of Georgia's Terry College of Business (Fall 2026).
 
 ## Problem
-My user base consists of budget-conscious PC gamers deciding which Steam game to buy next. Without GameWise, PC gamers would have to weigh several things at once: whether a game is highly regarded in the genre they like, fits their budget, provides good playtime per dollar, and if there are enough online players. With GameWise, they can eliminate the struggle of searching through Steam and deal sites, with GameWise, it turns all suitable games into one list. 
+My user base consists of budget-conscious PC gamers deciding which Steam game to buy next. Without GameWise, PC gamers would have to weigh several things at once: whether a game is highly regarded in the genre they like, fits their budget, provides good playtime per dollar, and if there are enough online players. With GameWise, they can eliminate the struggle of searching through Steam, with GameWise, it turns all suitable games into one list. 
 
 
 ## What it does
@@ -18,12 +18,12 @@ My app answers three questions:
 
 ## How to run it
 
-1. Ope the GameWise.ipynb file from this repository
+1. Open the GameWise.ipynb file from this repository
 2. Download steam_games.csv and input it into your Google Drive. The setup cell searches your Google Drive for this file and implements it into Colab
-3. Go to the Gemini website and get an API key. In Colab, click the key icon on the left and add a secret named "Gemini_API_KEY" with your key as its value, and turn on Notebook Access
+3. Go to the Gemini website and get an API key. In Colab, click the key icon on the left and add a secret named "GEMINI_API_KEY" with your key as its value, and turn on Notebook Access
 4. Run the setup cell and allow access to your Google Drive.
-5. Now input your desired answers to the categories and filters, such as genre and budget. 
-6. For the cells that use Gemini, it may display an error because of Gemini being overloaded. If this error comes about, the app waits and tries again, if the runs are not successful, it shows a short message instead of crashing. If the problem persists, keep run it periodically until it works to get the game descriptions
+5. To test with different genre or budget, change genre=RPG and budget=20 in sub question 1 and sub question 3 example cells, then run it again.  
+6. For the cells that use Gemini, it may display an error because of Gemini being overloaded. If this error comes about, the app waits and tries again, if the runs are not successful, it shows a short message instead of crashing. If the problem persists, keep running it periodically until it works to get the game descriptions
 
 ## Example output
 
@@ -48,7 +48,7 @@ FINAL FANTASY XIV Online: $19.99, 41.9 hours per dollar, 16,445 players online a
 ARK: Survival Evolved: $14.99, 14.53 hours per dollar, 31,240 players online at peak
 Brotato: $2.99, 13.31 hours per dollar, 6,592 players online at peak
 ```
-- **Gemini's brief description of a game:
+- **Gemini's brief description of a game:**
 
 ```
 *Stardew Valley* is an affordable farming and life simulator packed with hundreds of hours of content, making it perfect for anyone craving a cozy, relaxing adventure on a budget.
